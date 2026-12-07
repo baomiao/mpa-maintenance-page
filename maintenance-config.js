@@ -6,5 +6,5 @@
  */
 window.MPA_MAINTENANCE_CONFIG = Object.freeze({
   "startsAt": "2026-12-07T02:34:45+08:00",
-  "expectedEndsAt": "2026-12-07T11:00:00+08:00"
+  "expectedEndsAt": "2026-12-07T13:00:00+08:00"
 });
