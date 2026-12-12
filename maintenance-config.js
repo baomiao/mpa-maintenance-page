@@ -5,6 +5,6 @@
  * Hosted pages re-read this file every 60 seconds; publish changes to update existing visitors.
  */
 window.MPA_MAINTENANCE_CONFIG = Object.freeze({
-  "startsAt": "2026-12-07T02:34:45+08:00",
-  "expectedEndsAt": "2026-12-07T15:00:00+08:00"
+  "startsAt": "2026-12-12T19:48:03+08:00",
+  "expectedEndsAt": "2026-12-12T23:00:00+08:00"
 });
